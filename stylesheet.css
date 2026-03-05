@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a2e; /* Warna dasar gelap */
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Navigasi Tengah Atas */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+    margin: 0 auto; /* Menengahkan navigasi */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.contact-btn a {
+    background: white;
+    color: black;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Layout Split Screen */
+.hero {
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(to right, 
+        #4A90E2 0%, #4A90E2 45%, 
+        #0F172A 45%, #0F172A 55%, 
+        #E74C3C 55%, #E74C3C 100%);
+}
+
+.hero-content {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.text-section {
+    flex: 1;
+}
+
+.text-section h1 {
+    font-size: 4rem;
+    line-height: 1;
+    margin: 10px 0;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.icon {
+    background: white;
+    color: #1a1a2e;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 20px 20px 0px rgba(0,0,0,0.2);
+}
